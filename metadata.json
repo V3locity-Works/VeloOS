@@ -1,0 +1,6 @@
+{
+  "name": "VELO",
+  "description": "Offline-first browser OS for GitHub Pages, optimized for low-spec Chromebooks with preinstalled Windhawk-style desktop tweaks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
